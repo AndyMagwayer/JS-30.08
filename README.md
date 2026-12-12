@@ -1,4 +1,13 @@
 # JS-30.08
+
+## Guess the Number
+
+A Russian-language guessing game with a number input, feedback and a hearts indicator for remaining attempts.
+
+Start at [index.html](./index.html), enter a number and watch the hint and hearts after an incorrect attempt. The stylesheet linked by the entry page is `main.css`, not `styles.css`.
+
+**Project files:** [index.html](./index.html) · [script.js](./script.js) · [main.css](./main.css)
+
 # ![Screen](https://github.com/AndyMagwayer/JS-30.08/blob/main/Screenshot%202023-08-30%20180909.png)
 
 #Deploy:https://guess-the-number-game-magamed.netlify.app/
