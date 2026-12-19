@@ -50,3 +50,7 @@ JavaScript код:
 - Функция `startGame()` реализует игровой процесс. Она генерирует случайное число, устанавливает количество попыток (начально 5) и запускает цикл, в котором пользователю предлагается вводить числа. Если число пользователя совпадает с загаданным, игра завершается. Если нет, выводится подсказка и количество попыток уменьшается. Если попытки заканчиваются, игра спрашивает у пользователя, хочет ли он сыграть еще раз.
 - Главная функция `main()` выводит приветственное сообщение и спрашивает пользователя, хочет ли он начать игру. В зависимости от ответа, игра начинается или закрывается.
 - Мы запускаем главную функцию `main()` при загрузке страницы с помощью `
+
+## Invalid guesses still spend a turn
+
+[script.js](script.js) parses each prompt response and decrements the attempt counter for every non-match. Cancel or non-numeric input can consume an attempt without a higher/lower hint. Test cancellations, out-of-range values and the last attempt separately before reusing the loop.
