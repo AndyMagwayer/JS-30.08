@@ -50,3 +50,7 @@ JavaScript код:
 - Функция `startGame()` реализует игровой процесс. Она генерирует случайное число, устанавливает количество попыток (начально 5) и запускает цикл, в котором пользователю предлагается вводить числа. Если число пользователя совпадает с загаданным, игра завершается. Если нет, выводится подсказка и количество попыток уменьшается. Если попытки заканчиваются, игра спрашивает у пользователя, хочет ли он сыграть еще раз.
 - Главная функция `main()` выводит приветственное сообщение и спрашивает пользователя, хочет ли он начать игру. В зависимости от ответа, игра начинается или закрывается.
 - Мы запускаем главную функцию `main()` при загрузке страницы с помощью `
+
+## Avoid nested round calls for long replay sessions
+
+In [script.js](script.js), agreeing to replay after all five attempts invokes `startGame()` recursively. Each replay therefore retains the previous function frame until the nested game returns. For a reusable game, put the replay decision in an outer loop and make one round return a result; this also isolates reset logic from replay orchestration.
