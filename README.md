@@ -50,3 +50,7 @@ JavaScript код:
 - Функция `startGame()` реализует игровой процесс. Она генерирует случайное число, устанавливает количество попыток (начально 5) и запускает цикл, в котором пользователю предлагается вводить числа. Если число пользователя совпадает с загаданным, игра завершается. Если нет, выводится подсказка и количество попыток уменьшается. Если попытки заканчиваются, игра спрашивает у пользователя, хочет ли он сыграть еще раз.
 - Главная функция `main()` выводит приветственное сообщение и спрашивает пользователя, хочет ли он начать игру. В зависимости от ответа, игра начинается или закрывается.
 - Мы запускаем главную функцию `main()` при загрузке страницы с помощью `
+
+## Attempt count is not connected to heart markup
+
+[index.html](index.html) has an empty `.hearts-container`, and [main.css](main.css) defines 30px `.heart` elements. [script.js](script.js) only decrements a local `attempts` variable and logs the number; it never creates or updates these elements. If completing the visual game, derive the heart count from the round state at each wrong guess and reset it to five on replay.
