@@ -50,3 +50,7 @@ JavaScript код:
 - Функция `startGame()` реализует игровой процесс. Она генерирует случайное число, устанавливает количество попыток (начально 5) и запускает цикл, в котором пользователю предлагается вводить числа. Если число пользователя совпадает с загаданным, игра завершается. Если нет, выводится подсказка и количество попыток уменьшается. Если попытки заканчиваются, игра спрашивает у пользователя, хочет ли он сыграть еще раз.
 - Главная функция `main()` выводит приветственное сообщение и спрашивает пользователя, хочет ли он начать игру. В зависимости от ответа, игра начинается или закрывается.
 - Мы запускаем главную функцию `main()` при загрузке страницы с помощью `
+
+## Keep the visible input's range explicit
+
+The number field in [index.html](index.html) has a placeholder of 1 to 10, but no `min`, `max` or persistent label. If the on-page interface is connected to the game later, add those bounds and an accessible label; test native range validity using 0, 1, 10 and 11 independently of the prompt-loop implementation.
