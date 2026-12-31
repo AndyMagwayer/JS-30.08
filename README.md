@@ -50,3 +50,7 @@ JavaScript код:
 - Функция `startGame()` реализует игровой процесс. Она генерирует случайное число, устанавливает количество попыток (начально 5) и запускает цикл, в котором пользователю предлагается вводить числа. Если число пользователя совпадает с загаданным, игра завершается. Если нет, выводится подсказка и количество попыток уменьшается. Если попытки заканчиваются, игра спрашивает у пользователя, хочет ли он сыграть еще раз.
 - Главная функция `main()` выводит приветственное сообщение и спрашивает пользователя, хочет ли он начать игру. В зависимости от ответа, игра начинается или закрывается.
 - Мы запускаем главную функцию `main()` при загрузке страницы с помощью `
+
+## Check the guess controls at large text sizes
+
+[main.css](main.css) gives the input 10px padding and a 10px right margin and the button 20px horizontal padding; neither has a narrow-layout width rule. The controls are inline inside `.game-content`. In a future on-page version, test at a 320px viewport and enlarged text, keeping the input and action within the viewport even if they wrap onto separate lines. This verifies layout independently from the prompt-based game logic.
